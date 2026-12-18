@@ -8,6 +8,8 @@
 
 OrangeFox R12.0 для Galaxy Tab A7 10.4 LTE (**SM-T505, gta4l**) на прошивке Android 12 (A12, anti-rollback). Рассчитан на установку и обслуживание прошивок на Android 11: [LineageOS 18.1 и PixelExperience Plus](https://github.com/dolbaras/gta4l-gta4lwifi-roms).
 
+**Статус:** проект завершён, выпуск 2026-10-07 — финальный. Исходники и инструкции остаются открытыми.
+
 ### Скачать
 Вкладка **[Releases](../../releases)**: образ, архив для Odin, zip для установки из рекавери, md5. История изменений — [CHANGELOG.md](CHANGELOG.md).
 
@@ -48,6 +50,8 @@ cd <fox> && source build/envsetup.sh && lunch twrp_gta4l-eng && mka recoveryimag
 ## English
 
 OrangeFox R12.0 for the Galaxy Tab A7 10.4 LTE (**SM-T505, gta4l**) on the Android 12 firmware (A12, anti-rollback). Made for installing and servicing the Android 11 ROMs: [LineageOS 18.1 and PixelExperience Plus](https://github.com/dolbaras/gta4l-gta4lwifi-roms).
+
+**Status:** the project is finished; the 2026-10-07 release is the final one. Sources and instructions stay available.
 
 ### Download
 The **[Releases](../../releases)** tab: image, Odin archive, recovery-flashable zip, md5. History of changes: [CHANGELOG.md](CHANGELOG.md).
